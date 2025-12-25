@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AgriChain SDET Assignment Test Suite" parallel="false">
+    
+    <test name="Problem 1 Tests">
+        <classes>
+            <class name="com.agrichain.problem1.LongestSubstringTest"/>
+        </classes>
+    </test>
+    
+    <test name="Problem 2 - Input Page Tests">
+        <classes>
+            <class name="com.agrichain.problem2.tests.InputPageTest"/>
+        </classes>
+    </test>
+    
+    <test name="Problem 2 - Result Page Tests">
+        <classes>
+            <class name="com.agrichain.problem2.tests.ResultPageTest"/>
+        </classes>
+    </test>
+    
+    <test name="Problem 2 - User Journey Tests">
+        <classes>
+            <class name="com.agrichain.problem2.tests.UserJourneyTest"/>
+        </classes>
+    </test>
+    
+    <test name="Problem 2 - Algorithm Verification Tests">
+        <classes>
+            <class name="com.agrichain.problem2.tests.AlgorithmVerificationTest"/>
+        </classes>
+    </test>
+    
+</suite>
+
